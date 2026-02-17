@@ -1,0 +1,8 @@
+ollama:
+  base-url: http://localhost:${wiremock.server.port}
+  model: translategemma
+  timeout-sec: 5
+
+logging:
+  level:
+    com.example.translate: DEBUG
